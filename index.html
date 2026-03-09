@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtaLux Workshop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo" onclick="location.href='index.html'">ARTALUX</div>
+
+    <nav>
+      <div class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" role="button" tabindex="0">
+        <div></div><div></div><div></div>
+      </div>
+
+      <ul id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#workshop">About Workshop</a></li>
+        <li><a href="index2.html">Booking</a></li>
+        <li><a href="index.html#footer">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badges">
+          <span class="badge">✅ Mekanik Bersertifikat</span>
+          <span class="badge">⚡ Diagnosa Cepat</span>
+          <span class="badge">🛡️ Garansi Pekerjaan</span>
+          <span class="badge">⭐ Rating 4.9/5</span>
+        </div>
+
+        <h1>Car Workshop</h1>
+        <p class="hero-sub">
+          Servis berkala, perbaikan mesin, detailing, hingga perawatan mobil listrik — dikerjakan rapi, transparan, dan cepat.
+        </p>
+
+        <div class="hero-actions">
+        
+          <a href="index2.html"><button class="btn">Booking Sekarang</button></a>
+          <a href="#workshop"><button class="btn btn-ghost">Lihat Layanan</button></a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num" data-count="12">0</div>
+            <div class="stat-label">Tahun Pengalaman</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="5400">0</div>
+            <div class="stat-label">Pelanggan Puas</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="35">0</div>
+            <div class="stat-label">Teknisi & Crew</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="4.9">0</div>
+            <div class="stat-label">Rating Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <div class="pill">OPEN TODAY</div>
+            <div class="pill pill-soft">08.00 - 23.00</div>
+          </div>
+
+        <h3>Cek Slot Cepat</h3>
+        <p>Isi 3 data ini, lalu langsung diarahkan ke halaman booking.</p>
+
+<form class="quick-form" id="quickForm">
+  <input type="text" id="qNama" placeholder="Nama" required>
+  <input type="text" id="qMobil" placeholder="Mobil (contoh: Avanza)" required>
+
+  <select id="qLayanan" required>
+    <option value="">Pilih Layanan</option>
+    <option>Servis Ringan</option>
+    <option>Servis Berkala 10.000 KM</option>
+    <option>Servis Berkala 20.000 KM</option>
+    <option>Detailing Interior & Eksterior</option>
+    <option>Body Repair & Repaint Ulang</option>
+    <option>Perbaikan Kelistrikan</option>
+    <option>Perawatan Mobil Listrik</option>
+  </select>
+
+  <button type="submit" class="btn btn-block">Lanjut ke Booking</button>
+</form>
+          <div class="hero-mini-note">💡 Tips: Booking lebih pagi = proses lebih cepat.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKSHOP -->
+  <section id="workshop">
+    <div class="section-title">
+      <h2>Workshop Kami</h2>
+      <p class="section-sub">Lebih dari sekadar bengkel — fokus kualitas, transparansi, dan kenyamanan.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="info-box info-box-solid">
+        <h3>Tentang Kami</h3>
+        <p>
+          ARTALUX Workshop adalah workshop premium dengan mekanik bersertifikasi dan peralatan modern.
+          Kepuasan pelanggan adalah prioritas utama kami.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">✔ Estimasi Waktu & Pengerjaan</div>
+          <div class="feature-item">✔ Foto progress pengerjaan</div>
+          <div class="feature-item">✔ Sparepart original & recommended</div>
+        </div>
+      </div>
+
+      <div class="info-box info-box-solid">
+        <h3>Fasilitas</h3>
+        <div class="facility-grid">
+          <div class="facility-card">
+            <div class="facility-ico">📶</div>
+            <div>
+              <div class="facility-title">Wi-Fi & Lounge</div>
+              <div class="facility-sub">Ruang tunggu nyaman + minuman</div>
+            </div>
+          </div>
+          <div class="facility-card">
+            <div class="facility-ico">🧰</div>
+            <div>
+              <div class="facility-title">Tools Modern</div>
+              <div class="facility-sub">Diagnosa cepat & akurat</div>
+            </div>
+          </div>
+          <div class="facility-card">
+            <div class="facility-ico">🅿️</div>
+            <div>
+              <div class="facility-title">Parkir Luas</div>
+              <div class="facility-sub">Aman & mudah akses</div>
+            </div>
+          </div>
+          <div class="facility-card">
+            <div class="facility-ico">⚡</div>
+            <div>
+              <div class="facility-title">EV Ready</div>
+              <div class="facility-sub">Perawatan mobil listrik</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title" style="margin-top:60px;">
+      <h2>Layanan Unggulan</h2>
+      <p class="section-sub">Berikut ini lah layanan unggulan pada Workshop kami.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">🛠️</div><div class="service-tag">Fast</div></div>
+        <h4>Servis Ringan</h4><p>Ganti oli, filter, pengecekan umum, tuning basic.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">📌</div><div class="service-tag">Recommended</div></div>
+        <h4>Servis Berkala 10.000 KM</h4><p>Pemeriksaan rutin + pergantian komponen sesuai jadwal.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">✅</div><div class="service-tag">Full Check</div></div>
+        <h4>Servis Berkala 20.000 KM</h4><p>Pengecekan lebih detail untuk performa & keamanan.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">⚙️</div><div class="service-tag">Expert</div></div>
+        <h4>Overhaul Mesin</h4><p>Perbaikan menyeluruh untuk mesin bermasalah.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">💡</div><div class="service-tag">Electrical</div></div>
+        <h4>Perbaikan Kelistrikan</h4><p>ECU, sensor, kelistrikan body, diagnosa error.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">🎨</div><div class="service-tag">Body</div></div>
+        <h4>Body Repair & Repaint</h4><p>Perbaikan panel, repaint , finishing halus.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">✨</div><div class="service-tag">Premium</div></div>
+        <h4>Detailing</h4><p>Coating, poles, deep clean interior, hasil kinclong.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-top"><div class="service-ico">⚡</div><div class="service-tag">EV</div></div>
+        <h4>Mobil Listrik</h4><p>Check battery health, sistem pendingin, safety check.</p>
+      </div>
+    </div>
+
+    <div class="section-title" style="margin-top:60px;">
+      <h2>Galeri Workshop</h2>
+      <p class="section-sub">Demo gambar agar tampak ramai & berkesan.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item g1"></div>
+      <div class="gallery-item g2"></div>
+      <div class="gallery-item g3"></div>
+      <div class="gallery-item g4"></div>
+      <div class="gallery-item g5"></div>
+      <div class="gallery-item g6"></div>
+    </div>
+
+    <div class="section-title" style="margin-top:60px;">
+      <h2>Testimoni</h2>
+      <p class="section-sub">Ini lah testimoni dari pelanggan yang udah pernah melakukan perbaikan di workshop kami.</p>
+    </div>
+
+    <div class="testi-wrap">
+      <button class="testi-nav" id="testiPrev" aria-label="Prev">‹</button>
+
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-top">
+            <div class="avatar">J</div>
+            <div><div class="testi-name">Jeni</div><div class="testi-rate">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p>“Servis cepat, ruang tunggu nyaman. Mekaniknya komunikatif dan ramah.”</p>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-top">
+            <div class="avatar">F</div>
+            <div><div class="testi-name">Filia</div><div class="testi-rate">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p>“Detailing-nya rapi banget, mobil jadi kayak baru. Recommended!”</p>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-top">
+            <div class="avatar">W</div>
+            <div><div class="testi-name">Wira</div><div class="testi-rate">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p>“Diagnosa kelistrikan cepat ketemu. Pengerjaan sesuai estimasi.”</p>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-top">
+            <div class="avatar">L</div>
+            <div><div class="testi-name">Lanang</div><div class="testi-rate">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p>“Booking online gampang. Datang sesuai jadwal langsung dikonsultasi dan di tangani.”</p>
+        </div>
+      </div>
+
+      <button class="testi-nav" id="testiNext" aria-label="Next">›</button>
+    </div>
+
+    <div class="dots" id="testiDots"></div>
+
+   
+    <div class="cta-strip">
+      <div>
+        <h3>Siap servis hari ini?</h3>
+        <p>Klik booking untuk masuk ke halaman form booking khusus.</p>
+      </div>
+      <a href="index2.html"><button class="btn">Booking Sekarang</button></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">ARTALUX</div>
+        <p class="footer-desc">
+          Bengkel premium untuk servis berkala, perbaikan mesin, detailing, dan perawatan kendaraan modern.
+        </p>
+        <div class="footer-social">
+          <a class="social-btn" href="#" aria-label="Instagram">Instagram</a>
+          <a class="social-btn" href="#" aria-label="TikTok">TikTok</a>
+          <a class="social-btn" href="#" aria-label="WhatsApp">WhatsApp</a>
+          <a class="social-btn" href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-title">Kontak</div>
+        <ul class="footer-list">
+          <li>📱 +62 812-3456-7890 (WA)</li>
+          <li>✉️ artaluxworkshop@email.com</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-title">Alamat</div>
+        <ul class="footer-list">
+          <li>📍 Jl. Gatot Subroto No. 88</li>
+          <li>Kecamatan Denpasar Utara, Kota Denpasar</li>
+          <li>Indonesia 80111 </li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-title">Jam Operasional</div>
+        <ul class="footer-list">
+          <li>Senin - Jumat: 08.00 - 23.00</li>
+          <li>Sabtu: 08.00 - 21.00</li>
+          <li>Minggu & Libur: Tutup</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 ARTALUX Workshop</div>
+      <div>
+        <a href="index.html#home">Home</a> ·
+        <a href="index.html#workshop">Workshop</a> ·
+        <a href="index2.html">Booking</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

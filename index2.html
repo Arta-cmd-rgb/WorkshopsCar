@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtaLux Workshop - Booking</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo" onclick="location.href='index.html'">ARTALUX</div>
+
+    <nav>
+      <div class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" role="button" tabindex="0">
+        <div></div><div></div><div></div>
+      </div>
+
+      <ul id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#workshop">Workshop</a></li>
+        <li><a href="booking.html#booking">Booking</a></li>
+        <li><a href="index.html#footer">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero hero-mini">
+    <div class="hero-inner hero-mini-inner">
+      <div class="hero-left">
+        <div class="hero-badges">
+          <span class="badge">📅 Booking Online</span>
+          <span class="badge">⚡ Slot Cepat</span>
+          <span class="badge">🛡️ Garansi</span>
+        </div>
+        <h1>Form Booking Servis</h1>
+        <p class="hero-sub">Isi form di bawah ini.</p>
+        <div class="hero-actions">
+          <a href="index.html#workshop"><button class="btn btn-ghost">Kembali ke Halaman Utama</button></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="section-title"><h2>Form Booking Servis</h2></div>
+
+    <p class="booking-text">
+      Pastikan mobil Anda selalu dalam kondisi prima!<br>
+      Isi form di bawah ini untuk melakukan booking servis.
+    </p>
+
+    <div class="booking-form">
+      <form id="formBooking">
+        <input type="text" id="nama" placeholder="Nama Lengkap" required>
+        <input type="text" id="mobil" placeholder="Merk / Tipe Mobil" required>
+        <input type="date" id="tanggal" required>
+
+        <select id="kategori" required>
+          <option value="">Pilih Kategori Servis</option>
+          <option>Servis Ringan</option>
+          <option>Servis Berkala 10.000 KM</option>
+          <option>Servis Berkala 20.000 KM</option>
+          <option>Overhaul Mesin</option>
+          <option>Perbaikan Kelistrikan</option>
+          <option>Body Repair & Cat Ulang</option>
+          <option>Detailing Interior & Eksterior</option>
+          <option>Perawatan Mobil Listrik</option>
+        </select>
+
+        <select id="jenisMobil" required>
+          <option value="">Pilih Jenis Kendaraan</option>
+          <option>Sedan</option>
+          <option>SUV</option>
+          <option>MPV</option>
+          <option>Hatchback</option>
+          <option>Pickup</option>
+          <option>Mobil Listrik</option>
+        </select>
+
+        <select id="waktu" required>
+          <option value="">Pilih Waktu Kedatangan</option>
+          <option>08.00 - 10.00</option>
+          <option>10.00 - 12.00</option>
+          <option>13.00 - 15.00</option>
+          <option>15.00 - 17.00</option>
+        </select>
+
+        <select id="pembayaran" required>
+          <option value="">Metode Pembayaran</option>
+          <option>Cash</option>
+          <option>Transfer Bank</option>
+          <option>QRIS</option>
+          <option>Kartu Debit</option>
+          <option>Kartu Kredit</option>
+        </select>
+
+        <button type="submit" class="btn btn-block">Kirim Booking</button>
+      </form>
+
+      <div class="success" id="successMsg">Booking berhasil ditambahkan!</div>
+    </div>
+
+    <div class="section-title" style="margin-top:60px;"><h2>Riwayat Booking</h2></div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Mobil</th>
+            <th>Tanggal</th>
+            <th>Kategori</th>
+            <th>Jenis</th>
+            <th>Waktu</th>
+            <th>Pembayaran</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="bookingTable"></tbody>
+      </table>
+    </div>
+
+    <div class="cta-strip" style="margin-top:40px;">
+      <div>
+        <h3>Mau lihat halaman utama lagi?</h3>
+        <p>Klik tombol di samping untuk kembali.</p>
+      </div>
+      <a href="index.html#home"><button class="btn">Kembali ke Halaman Utama</button></a>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-bottom">
+      <div>© 2026 ARTALUX Workshop</div>
+      <div>
+        <a href="index.html#home">Home</a> ·
+        <a href="index.html#workshop">Workshop</a> ·
+        <a href="index2.html">Booking</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
